@@ -2,6 +2,7 @@
 title: Thoughts on writing
 description: An essay on writing and what I will try to do on this space.
 published: 2026-08-06
+draft: true
 category: Essays
 cover: posts/attachments/thoughts-on-writing.jpg
 tags:
@@ -68,12 +69,82 @@ Yet, the pretense of neutrality does not dissolve those rules, it moves them out
 
 Writing is subject to the same limitations. A text cannot exist outside the choices of its author: what they include, what they omit, what language they use, and what knowledge they assume. A writer may attempt to be neutral, but even the decision of what deserves an explanation and what can be left unsaid creates a relationship with the reader. In this sense, writing is not only an act of transmitting information, but also an act of defining the conditions under which that information is received.
 
-## Audience design
+## Every text imagines a reader
 
-## The balance of conscious choices
+Acknowledge the sheer number of decisions involved.
 
-## Accessibility and inclusivity
+    Nobody evaluates every word, sentence, heading and typographic choice from first principles.
 
-## Connecting the dots
+    Habit, intuition and convention are unavoidable parts of writing.
 
-## Conclusion
+Establish the central tension.
+
+    Pure instinct can reproduce conventions and assumptions without noticing them.
+
+    Constant self-monitoring can produce paralysis, stiffness and writing that feels engineered rather than expressed.
+
+    Consciousness is valuable, but total conscious control is neither possible nor desirable.
+
+Introduce the idea of deliberate defaults.
+
+    Decide on a small number of principles before writing.
+
+    Let those principles guide ordinary decisions without relitigating them constantly.
+
+    Possible principles:
+
+        provide necessary context;
+
+        prefer clarity to performance;
+
+        retain precision;
+
+        distinguish fact, interpretation and personal reaction;
+
+        avoid unnecessary barriers.
+
+Separate drafting from evaluation.
+
+    Drafting allows ideas and connections to emerge.
+
+    Editing is where audience assumptions, structure and accessibility can be examined more systematically.
+
+    This protects spontaneity while still making reflection part of the process.
+
+Treat rules and measurements as diagnostic tools.
+
+    Readability scores, style checkers and linting can reveal patterns.
+
+    They cannot decide whether a sentence is appropriate.
+
+    Shorter is not automatically clearer.
+
+    Common vocabulary is not automatically more accurate.
+
+    Complexity may belong to the subject; the goal is to remove unnecessary complexity.
+
+Make the principles explicitly provisional.
+
+    Context may justify breaking a normal rule.
+
+    Different subjects may need different levels of explanation or formality.
+
+    Inconsistency is not necessarily failure; sometimes it reflects learning.
+
+    The important point is being able to examine and revise a choice.
+
+Transition into accessibility.
+
+    If choices are judged partly by how they affect readers, accessibility becomes a concrete measure of whether those choices are working.
+
+## Deliberate, not rigid
+
+## Removing avoidable barriers
+
+## The assumptions carried by language
+
+## Turning principles into a workflow
+
+## A provisional promise
+
+
