@@ -36,6 +36,6 @@
   },
   "devDependencies": {
     "@types/luxon": "^3.7.6",
-    "@vvago/vale": "^3.17.1"
+    "@vvago/vale": "^3.25.1"
   }
 }
