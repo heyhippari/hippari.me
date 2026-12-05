@@ -35,7 +35,7 @@
     "wrangler": "^4.119.0"
   },
   "devDependencies": {
-    "@types/luxon": "^3.7.3",
+    "@types/luxon": "^3.7.6",
     "@vvago/vale": "^3.17.1"
   }
 }
