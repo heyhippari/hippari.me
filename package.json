@@ -23,7 +23,7 @@
     "@fontsource/atkinson-hyperlegible-mono": "^5.2.7",
     "@fontsource/atkinson-hyperlegible-next": "^5.2.8",
     "@tailwindcss/typography": "^0.5.20",
-    "@tailwindcss/vite": "^4.3.2",
+    "@tailwindcss/vite": "^4.3.5",
     "astro": "^7.4.14",
     "glightbox": "^3.3.1",
     "luxon": "^3.7.2",
@@ -31,7 +31,7 @@
     "satori": "^0.64.3",
     "satteri": "^0.11.0",
     "sharp": "^0.35.3",
-    "tailwindcss": "^4.3.2",
+    "tailwindcss": "^4.3.5",
     "wrangler": "^4.171.0"
   },
   "devDependencies": {
