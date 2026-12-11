@@ -15,7 +15,7 @@
     "vale:sync": "./node_modules/@vvago/vale/bin/vale sync"
   },
   "dependencies": {
-    "@astrojs/cloudflare": "^14.4.10",
+    "@astrojs/cloudflare": "^15.0.0",
     "@astrojs/markdown-satteri": "^0.4.10",
     "@astrojs/mdx": "^8.1.6",
     "@astrojs/rss": "^4.0.20",
